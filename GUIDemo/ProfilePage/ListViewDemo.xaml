@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="GUIDemo.ListViewDemo"
+             BackgroundColor="#f2f2f2"
+             Title="Finance Manager">
+
+    <Grid>
+        <!-- Layout Configuration -->
+        <Grid.RowDefinitions>
+            <RowDefinition Height="*" />
+        </Grid.RowDefinitions>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="200" />
+            <ColumnDefinition Width="*" />
+        </Grid.ColumnDefinitions>
+
+        <!-- Sidebar -->
+        <StackLayout Grid.Row="0" Grid.Column="0" BackgroundColor="#1c1c1c" Padding="10" VerticalOptions="FillAndExpand">
+            <!-- Sidebar Logo -->
+            <Image Source="crown.png"
+                   HeightRequest="100"
+                   WidthRequest="100"
+                   Aspect="AspectFit"
+                   HorizontalOptions="Center"
+                   VerticalOptions="Start"
+                   Margin="0,20,0,20" />
+
+            <!-- Navigation Buttons -->
+            <StackLayout Spacing="20">
+                <!-- Overview Button -->
+                <Frame BackgroundColor="Transparent" Padding="5">
+                    <StackLayout Orientation="Horizontal" Padding="10" Spacing="10">
+                        <Image Source="a.png" 
+                               HeightRequest="20" 
+                               WidthRequest="20" 
+                               VerticalOptions="Center" />
+                        <Label Text="Overview" 
+                               TextColor="#ffffff" 
+                               FontAttributes="Bold" 
+                               FontSize="16"
+                               FontFamily="Aharoni"
+                               VerticalOptions="Center" />
+                    </StackLayout>
+                    <Frame.GestureRecognizers>
+                        <TapGestureRecognizer Tapped="NavigateToOverview" />
+                    </Frame.GestureRecognizers>
+                </Frame>
+
+                <!-- Plans Button -->
+                <Frame BackgroundColor="Transparent" Padding="5">
+                    <StackLayout Orientation="Horizontal" Padding="10" Spacing="10">
+                        <Image Source="plans.png" 
+                               HeightRequest="20" 
+                               WidthRequest="20" 
+                               VerticalOptions="Center" />
+                        <Label Text="Plans" 
+                               TextColor="#ffffff" 
+                               FontAttributes="Bold" 
+                               FontSize="16"
+                               FontFamily="Aharoni"
+                               VerticalOptions="Center" />
+                    </StackLayout>
+                    <Frame.GestureRecognizers>
+                        <TapGestureRecognizer Tapped="NavigateToPlans" />
+                    </Frame.GestureRecognizers>
+                </Frame>
+
+                <!-- My Profile Button -->
+                <Frame BackgroundColor="#404040" Padding="5" CornerRadius="10">
+                    <StackLayout Orientation="Horizontal" Padding="10" Spacing="10">
+                        <Image Source="profileorange.png" 
+                               HeightRequest="20" 
+                               WidthRequest="20" 
+                               VerticalOptions="Center" />
+                        <Label Text="My Profile" 
+                               TextColor="#ec7c34" 
+                               FontAttributes="Bold" 
+                               FontSize="16"
+                               FontFamily="Aharoni"
+                               VerticalOptions="Center" />
+                    </StackLayout>
+                    <Frame.GestureRecognizers>
+                        <TapGestureRecognizer Tapped="NavigateToProfile" />
+                    </Frame.GestureRecognizers>
+                </Frame>
+
+                <!-- Settings Button -->
+                <Frame BackgroundColor="Transparent" Padding="5">
+                    <StackLayout Orientation="Horizontal" Padding="10" Spacing="10">
+                        <Image Source="settings.png" 
+                               HeightRequest="20" 
+                               WidthRequest="20" 
+                               VerticalOptions="Center" />
+                        <Label Text="Settings" 
+                               TextColor="#ffffff" 
+                               FontAttributes="Bold" 
+                               FontSize="16"
+                               FontFamily="Aharoni"
+                               VerticalOptions="Center" />
+                    </StackLayout>
+                    <Frame.GestureRecognizers>
+                        <TapGestureRecognizer Tapped="NavigateToSettings" />
+                    </Frame.GestureRecognizers>
+                </Frame>
+            </StackLayout>
+        </StackLayout>
+
+        <!-- Main Content -->
+        <Grid Grid.Row="0" Grid.Column="1">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="100" />
+                <RowDefinition Height="*" />
+            </Grid.RowDefinitions>
+
+            <!-- Horizontal MainBar -->
+            <Grid Grid.Row="0" BackgroundColor="#ffffff" Padding="10">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="Auto" />
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="Auto" />
+                </Grid.ColumnDefinitions>
+
+                <Image Grid.Column="0"
+                       Source="streifen.png"
+                       HeightRequest="130"
+                       WidthRequest="130"
+                       Aspect="AspectFit"
+                       VerticalOptions="Center"
+                       HorizontalOptions="Start"
+                       Margin="-10,0,0,0" />
+
+                <Label x:Name="WelcomeLabel"
+                       Text="Welcome back, "
+                       FontSize="18"
+                       FontAttributes="Bold"
+                       FontFamily="Aharoni"
+                       VerticalOptions="Center"
+                       TextColor="#000000" 
+                       Margin="150,0,0,0"
+                       TextTransform="Uppercase" />
+
+                <Entry Grid.Column="1"
+                       Placeholder="Search..."
+                       FontFamily="Segoe UI"
+                       WidthRequest="250"
+                       HeightRequest="40"
+                       BackgroundColor="#ffffff" 
+                       TextColor="#000000"
+                       VerticalOptions="Center" 
+                       Margin="20,0" />
+
+                <StackLayout Grid.Column="2" Orientation="Horizontal" Spacing="10" VerticalOptions="Center">
+                    <Image Source="profilewiss.png"
+                           Aspect="AspectFit"
+                           HeightRequest="30"
+                           WidthRequest="30">
+                        <Image.GestureRecognizers>
+                            <TapGestureRecognizer Tapped="NavigateToProfile" />
+                        </Image.GestureRecognizers>
+                    </Image>
+                    <Label Text="Profile"
+                           FontSize="14"
+                           FontFamily="SegoeUIThinBold"
+                           VerticalOptions="Center"
+                           TextColor="#000000">
+                        <Label.GestureRecognizers>
+                            <TapGestureRecognizer Tapped="NavigateToProfile" />
+                        </Label.GestureRecognizers>
+                    </Label>
+                </StackLayout>
+            </Grid>
+
+            <!-- Main Content Area -->
+            <ScrollView Grid.Row="1" Padding="20" BackgroundColor="#f2f2f2">
+                <StackLayout HorizontalOptions="Center" VerticalOptions="Start">
+                    <Frame BackgroundColor="#ffffff" 
+                           CornerRadius="20" 
+                           Padding="20" 
+                           HeightRequest="350"
+                           WidthRequest="320"
+                           HasShadow="True">
+
+                        <StackLayout>
+                            <Label Text="Username:"
+                                   FontAttributes="Bold"
+                                   FontSize="16"
+                                   FontFamily="Aharoni"
+                                   TextColor="#000000"
+                                   HorizontalOptions="Start"
+                                   VerticalOptions="Start"
+                                   TextTransform="Uppercase"
+                                   Margin="0,0,0,10" />
+
+                            <Label x:Name="UsernameLabel"
+                                   TextColor="#4f4f4f"
+                                   FontSize="14"
+                                   FontFamily="SegoeUIThin"
+                                   HorizontalOptions="Start"
+                                   VerticalOptions="Start"
+                                   Margin="0,0,0,10" />
+                        </StackLayout>
+                    </Frame>
+                </StackLayout>
+            </ScrollView>
+        </Grid>
+    </Grid>
+</ContentPage>

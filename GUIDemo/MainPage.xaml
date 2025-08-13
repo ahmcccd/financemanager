@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="GUIDemo.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="15">
+            <!-- Titel und Begrüßung -->
+            <Label Text="Finance Manager"
+                   FontSize="Large"
+                   FontFamily="Aharoni"
+                   HorizontalOptions="Center" />
+            <Label Text="Bitte registrieren Sie sich, um fortzufahren."
+                   FontSize="Medium"
+                   FontFamily="Segoe UI" />
+
+            <!-- Eingabefelder für Name -->
+            <Entry x:Name="NameEntry"
+                   Placeholder="Name (nur Buchstaben)"
+                   FontFamily="Segoe UI"
+                   PlaceholderColor="#aaaaaa" />
+            <Label x:Name="NameValidation"
+                   Text="Ungültiger Name"
+                   FontFamily="Aharoni"
+                   TextColor="Red"
+                   IsVisible="False" />
+
+            <!-- Eingabefelder für Passwort -->
+            <Entry x:Name="PasswordEntry"
+                   Placeholder="Passwort (nur Zahlen)"
+                   IsPassword="True"
+                   FontFamily="Segoe UI"
+                   PlaceholderColor="#aaaaaa" />
+            <Label x:Name="PasswordValidation"
+                   Text="Ungültiges Passwort"
+                   FontFamily="Aharoni"
+                   TextColor="Red"
+                   IsVisible="False" />
+
+            <!-- Weiter-Button -->
+            <Button Text="Registrieren"
+                    x:Name="TexteBearbeiten"
+                    FontAttributes="Bold"
+                    FontFamily="Aharoni"
+                    IsEnabled="False"
+                    Clicked="TexteBearbeiten_Clicked"
+                    HorizontalOptions="Center" />
+
+            <!-- FAQ-Bereich -->
+            <Frame BackgroundColor="#f9f9f9" CornerRadius="10" Padding="15" Margin="0,20">
+                <StackLayout Spacing="10">
+                    <Label Text="Willkommen bei Finance Manager"
+                           FontSize="20"
+                           FontAttributes="Bold"
+                           FontFamily="Aharoni"
+                           TextColor="#333333" />
+                    <Label Text="Hier finden Sie eine Übersicht über die Funktionen der App und einige nützliche Ressourcen"
+                           FontSize="14"
+                           FontFamily="Segoe UI"
+                           TextColor="#666666" />
+
+                    <Label Text="Geführtes erstes Projekt"
+                           FontSize="18"
+                           FontAttributes="Bold"
+                           FontFamily="Aharoni"
+                           TextColor="#333333" />
+                    <Label Text="Es ist Zeit, die Theorie hinter sich zu lassen und ein eigenes Projekt zu starten. Hier sind einige wichtige Links, die mir geholfen haben:"
+                           FontSize="14"
+                           FontFamily="Segoe UI"
+                           TextColor="#666666" />
+                    <Label Text="• Erste Schritte mit MAUI: https://www.google.ch/search?q=first+maui+app+tutorial"
+                           TextColor="#1c87c9"
+                           FontFamily="Segoe UI" />
+                    <Label Text="• GUI-Demoprojekt: https://dev.azure.com/gibbdev/Maui_GUIDemo/_git/GUIDemo"
+                           TextColor="#1c87c9"
+                           FontFamily="Segoe UI" />
+                    <Label Text="• MAUI Showcase: https://github.com/jsuarezruiz/dotnet-maui-showcase"
+                           TextColor="#1c87c9"
+                           FontFamily="Segoe UI" />
+
+                    <Label Text="MAUI Architektur und Design Patterns"
+                           FontSize="18"
+                           FontAttributes="Bold"
+                           FontFamily="Aharoni"
+                           TextColor="#333333" />
+                    <Label Text="Finance Manager nutzt die klassische XAML-C# Architektur. Das bedeutet, dass Benutzerinteraktionen über Code-Behind-Dateien gesteuert werden. Für weiterführende Architekturmodelle wie MVVM oder MVU schauen Sie sich die Links unten an."
+                           FontSize="14"
+                           FontFamily="Segoe UI"
+                           TextColor="#666666" />
+                    <Label Text="• Model-View-Update (MVU): https://elmprogramming.com/model-view-update-part-1.html"
+                           TextColor="#1c87c9"
+                           FontFamily="Segoe UI" />
+
+                    <Label Text="Steuerelemente und Drittanbieter"
+                           FontSize="18"
+                           FontAttributes="Bold"
+                           FontFamily="Aharoni"
+                           TextColor="#333333" />
+                    <Label Text="Unsere App nutzt die nativen MAUI-Steuerelemente. Für benutzerdefinierte Erweiterungen können Sie Drittanbieter-Lösungen wie DevExpress oder Syncfusion verwenden:"
+                           FontSize="14"
+                           FontFamily="Segoe UI"
+                           TextColor="#666666" />
+                    <Label Text="• DevExpress: https://www.devexpress.com"
+                           TextColor="#1c87c9"
+                           FontFamily="Segoe UI" />
+                    <Label Text="• Syncfusion Community License: https://www.syncfusion.com/sales/communitylicense"
+                           TextColor="#1c87c9"
+                           FontFamily="Segoe UI" />
+                </StackLayout>
+            </Frame>
+
+            <!-- Spielanleitung -->
+            <Frame BackgroundColor="#ffffff" CornerRadius="10" Padding="15">
+                <StackLayout Spacing="10">
+                    <Label Text="So funktioniert die App"
+                           FontSize="20"
+                           FontAttributes="Bold"
+                           FontFamily="Aharoni"
+                           TextColor="#333333" />
+                    <Label Text="1. Registrierung"
+                           FontSize="18"
+                           FontAttributes="Bold"
+                           FontFamily="Aharoni"
+                           TextColor="#333333" />
+                    <Label Text="Geben Sie Ihren Benutzernamen und Ihr Passwort ein, um ein Konto zu erstellen. Nach erfolgreicher Registrierung werden Sie zur Hauptseite weitergeleitet."
+                           FontSize="14"
+                           FontFamily="Segoe UI"
+                           TextColor="#666666" />
+
+                    <Label Text="2. Budgetplanung"
+                           FontSize="18"
+                           FontAttributes="Bold"
+                           FontFamily="Aharoni"
+                           TextColor="#333333" />
+                    <Label Text="Verwenden Sie den Schieberegler, um Ihr Budget festzulegen. Klicken Sie anschließend auf 'Calculate Plans', um eine Liste passender Finanzpläne anzuzeigen."
+                           FontSize="14"
+                           FontFamily="Segoe UI"
+                           TextColor="#666666" />
+
+                    <Label Text="3. Pläne verwalten"
+                           FontSize="18"
+                           FontAttributes="Bold"
+                           FontFamily="Aharoni"
+                           TextColor="#333333" />
+                    <Label Text="Markieren Sie Pläne als abgeschlossen oder löschen Sie sie bei Bedarf. Die Änderungen werden automatisch gespeichert."
+                           FontSize="14"
+                           FontFamily="Segoe UI"
+                           TextColor="#666666" />
+
+                    <Label Text="4. Seiten Navigation"
+                           FontSize="18"
+                           FontAttributes="Bold"
+                           FontFamily="Aharoni"
+                           TextColor="#333333" />
+                    <Label Text="Nutzen Sie die Seitenleiste, um zwischen den Hauptfunktionen zu wechseln, wie z. B. Einstellungen, Profil und Übersicht."
+                           FontSize="14"
+                           FontFamily="Segoe UI"
+                           TextColor="#666666" />
+
+                    <Label Text="5. Mehr über MAUI erfahren"
+                           FontSize="18"
+                           FontAttributes="Bold"
+                           FontFamily="Aharoni"
+                           TextColor="#333333" />
+                    <Label Text="Nutzen Sie die oben angegebenen Links, um mehr über MAUI und die App-Entwicklung zu erfahren."
+                           FontSize="14"
+                           FontFamily="Segoe UI"
+                           TextColor="#666666" />
+                </StackLayout>
+            </Frame>
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

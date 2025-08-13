@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="GUIDemo.TexteBearbeiten">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="15">
+            <!-- Überschrift -->
+            <Label Text="Login"
+                   FontSize="Large"
+                   FontFamily="Aharoni"
+                   HorizontalOptions="Center" />
+
+            <!-- Beschreibung -->
+            <Label Text="Bitte geben Sie Ihren Namen und Ihr Passwort ein."
+                   FontSize="Medium"
+                   FontFamily="Segoe UI" />
+
+            <!-- Eingabefelder -->
+            <Entry x:Name="NameEntry"
+                   Placeholder="Name (nur Buchstaben)"
+                   FontFamily="Segoe UI"
+                   PlaceholderColor="#aaaaaa" />
+
+            <Entry x:Name="PasswordEntry"
+                   Placeholder="Passwort (nur Zahlen)"
+                   FontFamily="Segoe UI"
+                   IsPassword="True"
+                   PlaceholderColor="#aaaaaa" />
+
+            <!-- Button -->
+            <Button Text="Einloggen"
+                    FontFamily="Aharoni"
+                    FontAttributes="Bold"
+                    Clicked="OnLoginClicked"
+                    HorizontalOptions="Center" />
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

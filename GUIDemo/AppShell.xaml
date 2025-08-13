@@ -1,0 +1,43 @@
+<Shell
+    x:Class="GUIDemo.AppShell"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:local="clr-namespace:GUIDemo">
+
+    <!-- MainPage als eigenständige Route ohne Flyout -->
+    <ShellContent 
+        Route="MainPage"
+        ContentTemplate="{DataTemplate local:MainPage}" 
+        Shell.FlyoutBehavior="Disabled" />
+
+    <!-- TexteBearbeiten als eigenständige Route ohne Flyout -->
+    <ShellContent 
+        Route="TexteBearbeiten"
+        ContentTemplate="{DataTemplate local:TexteBearbeiten}" 
+        Shell.FlyoutBehavior="Disabled" />
+
+    <!-- Flyout-System -->
+    <FlyoutItem Title="Overview">
+        <Tab Title="Grid">
+            <ShellContent ContentTemplate="{DataTemplate local:GridDemo}" />
+        </Tab>
+    </FlyoutItem>
+
+    <FlyoutItem Title="Plans">
+        <Tab Title="Werte setzen">
+            <ShellContent ContentTemplate="{DataTemplate local:WerteSetzen}" />
+        </Tab>
+    </FlyoutItem>
+
+    <FlyoutItem Title="ProfilePage">
+        <Tab Title="ListView">
+            <ShellContent ContentTemplate="{DataTemplate local:ListViewDemo}" />
+        </Tab>
+    </FlyoutItem>
+
+    <FlyoutItem Title="Settings">
+        <Tab Title="Anzeige">
+            <ShellContent ContentTemplate="{DataTemplate local:Anzeigen}" />
+        </Tab>
+    </FlyoutItem>
+</Shell>

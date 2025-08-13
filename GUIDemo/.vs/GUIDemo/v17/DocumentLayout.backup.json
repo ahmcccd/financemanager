@@ -1,0 +1,406 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ahmed\\OneDrive\\Desktop\\322\\GUIDemo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DAFBA7B6-68FB-4882-92DC-C64EF5F5CF7C}|GUIDemo.csproj|c:\\users\\ahmed\\onedrive\\desktop\\322\\guidemo\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DAFBA7B6-68FB-4882-92DC-C64EF5F5CF7C}|GUIDemo.csproj|solutionrelative:mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAFBA7B6-68FB-4882-92DC-C64EF5F5CF7C}|GUIDemo.csproj|c:\\users\\ahmed\\onedrive\\desktop\\322\\guidemo\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{DAFBA7B6-68FB-4882-92DC-C64EF5F5CF7C}|GUIDemo.csproj|solutionrelative:mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAFBA7B6-68FB-4882-92DC-C64EF5F5CF7C}|GUIDemo.csproj|c:\\users\\ahmed\\onedrive\\desktop\\322\\guidemo\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{DAFBA7B6-68FB-4882-92DC-C64EF5F5CF7C}|GUIDemo.csproj|solutionrelative:appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAFBA7B6-68FB-4882-92DC-C64EF5F5CF7C}|GUIDemo.csproj|c:\\users\\ahmed\\onedrive\\desktop\\322\\guidemo\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{DAFBA7B6-68FB-4882-92DC-C64EF5F5CF7C}|GUIDemo.csproj|solutionrelative:app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAFBA7B6-68FB-4882-92DC-C64EF5F5CF7C}|GUIDemo.csproj|c:\\users\\ahmed\\onedrive\\desktop\\322\\guidemo\\views\\textebearbeiten.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{DAFBA7B6-68FB-4882-92DC-C64EF5F5CF7C}|GUIDemo.csproj|solutionrelative:views\\textebearbeiten.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAFBA7B6-68FB-4882-92DC-C64EF5F5CF7C}|GUIDemo.csproj|c:\\users\\ahmed\\onedrive\\desktop\\322\\guidemo\\settings\\anzeigen.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{DAFBA7B6-68FB-4882-92DC-C64EF5F5CF7C}|GUIDemo.csproj|solutionrelative:settings\\anzeigen.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAFBA7B6-68FB-4882-92DC-C64EF5F5CF7C}|GUIDemo.csproj|c:\\users\\ahmed\\onedrive\\desktop\\322\\guidemo\\resources\\fonts\\ahronbd.ttf||{25834150-CD7E-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{DAFBA7B6-68FB-4882-92DC-C64EF5F5CF7C}|GUIDemo.csproj|solutionrelative:resources\\fonts\\ahronbd.ttf||{25834150-CD7E-11D0-92DF-00A0C9138C45}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAFBA7B6-68FB-4882-92DC-C64EF5F5CF7C}|GUIDemo.csproj|c:\\users\\ahmed\\onedrive\\desktop\\322\\guidemo\\profilepage\\listviewdemo.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DAFBA7B6-68FB-4882-92DC-C64EF5F5CF7C}|GUIDemo.csproj|solutionrelative:profilepage\\listviewdemo.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAFBA7B6-68FB-4882-92DC-C64EF5F5CF7C}|GUIDemo.csproj|c:\\users\\ahmed\\onedrive\\desktop\\322\\guidemo\\profilepage\\listviewdemo.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{DAFBA7B6-68FB-4882-92DC-C64EF5F5CF7C}|GUIDemo.csproj|solutionrelative:profilepage\\listviewdemo.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAFBA7B6-68FB-4882-92DC-C64EF5F5CF7C}|GUIDemo.csproj|c:\\users\\ahmed\\onedrive\\desktop\\322\\guidemo\\plans\\wertesetzen.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{DAFBA7B6-68FB-4882-92DC-C64EF5F5CF7C}|GUIDemo.csproj|solutionrelative:plans\\wertesetzen.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAFBA7B6-68FB-4882-92DC-C64EF5F5CF7C}|GUIDemo.csproj|c:\\users\\ahmed\\onedrive\\desktop\\322\\guidemo\\plans\\planviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DAFBA7B6-68FB-4882-92DC-C64EF5F5CF7C}|GUIDemo.csproj|solutionrelative:plans\\planviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAFBA7B6-68FB-4882-92DC-C64EF5F5CF7C}|GUIDemo.csproj|c:\\users\\ahmed\\onedrive\\desktop\\322\\guidemo\\plans\\plan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DAFBA7B6-68FB-4882-92DC-C64EF5F5CF7C}|GUIDemo.csproj|solutionrelative:plans\\plan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAFBA7B6-68FB-4882-92DC-C64EF5F5CF7C}|GUIDemo.csproj|c:\\users\\ahmed\\onedrive\\desktop\\322\\guidemo\\overview\\griddemo.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DAFBA7B6-68FB-4882-92DC-C64EF5F5CF7C}|GUIDemo.csproj|solutionrelative:overview\\griddemo.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAFBA7B6-68FB-4882-92DC-C64EF5F5CF7C}|GUIDemo.csproj|c:\\users\\ahmed\\onedrive\\desktop\\322\\guidemo\\overview\\griddemo.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{DAFBA7B6-68FB-4882-92DC-C64EF5F5CF7C}|GUIDemo.csproj|solutionrelative:overview\\griddemo.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAFBA7B6-68FB-4882-92DC-C64EF5F5CF7C}|GUIDemo.csproj|c:\\users\\ahmed\\onedrive\\desktop\\322\\guidemo\\obj\\guidemo.csproj.nuget.g.props||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{DAFBA7B6-68FB-4882-92DC-C64EF5F5CF7C}|GUIDemo.csproj|solutionrelative:obj\\guidemo.csproj.nuget.g.props||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAFBA7B6-68FB-4882-92DC-C64EF5F5CF7C}|GUIDemo.csproj|c:\\users\\ahmed\\onedrive\\desktop\\322\\guidemo\\plans\\wertesetzen.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DAFBA7B6-68FB-4882-92DC-C64EF5F5CF7C}|GUIDemo.csproj|solutionrelative:plans\\wertesetzen.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAFBA7B6-68FB-4882-92DC-C64EF5F5CF7C}|GUIDemo.csproj|c:\\users\\ahmed\\onedrive\\desktop\\322\\guidemo\\appshell.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DAFBA7B6-68FB-4882-92DC-C64EF5F5CF7C}|GUIDemo.csproj|solutionrelative:appshell.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAFBA7B6-68FB-4882-92DC-C64EF5F5CF7C}|GUIDemo.csproj|c:\\users\\ahmed\\onedrive\\desktop\\322\\guidemo\\settings\\anzeigen.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DAFBA7B6-68FB-4882-92DC-C64EF5F5CF7C}|GUIDemo.csproj|solutionrelative:settings\\anzeigen.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAFBA7B6-68FB-4882-92DC-C64EF5F5CF7C}|GUIDemo.csproj|c:\\users\\ahmed\\onedrive\\desktop\\322\\guidemo\\converters\\completedtobuttontextconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DAFBA7B6-68FB-4882-92DC-C64EF5F5CF7C}|GUIDemo.csproj|solutionrelative:converters\\completedtobuttontextconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAFBA7B6-68FB-4882-92DC-C64EF5F5CF7C}|GUIDemo.csproj|c:\\users\\ahmed\\onedrive\\desktop\\322\\guidemo\\views\\textebearbeiten.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DAFBA7B6-68FB-4882-92DC-C64EF5F5CF7C}|GUIDemo.csproj|solutionrelative:views\\textebearbeiten.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ahmed\\OneDrive\\Desktop\\322\\GUIDemo\\obj\\Debug\\net8.0-windows10.0.19041.0\\win10-x64\\Platforms\\Windows\\App.g.i.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:obj\\Debug\\net8.0-windows10.0.19041.0\\win10-x64\\Platforms\\Windows\\App.g.i.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAFBA7B6-68FB-4882-92DC-C64EF5F5CF7C}|GUIDemo.csproj|c:\\users\\ahmed\\onedrive\\desktop\\322\\guidemo\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DAFBA7B6-68FB-4882-92DC-C64EF5F5CF7C}|GUIDemo.csproj|solutionrelative:mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 18,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "WerteSetzen.xaml",
+              "DocumentMoniker": "C:\\Users\\ahmed\\OneDrive\\Desktop\\322\\GUIDemo\\Plans\\WerteSetzen.xaml",
+              "RelativeDocumentMoniker": "Plans\\WerteSetzen.xaml",
+              "ToolTip": "C:\\Users\\ahmed\\OneDrive\\Desktop\\322\\GUIDemo\\Plans\\WerteSetzen.xaml",
+              "RelativeToolTip": "Plans\\WerteSetzen.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-01-09T09:43:17.324Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "WerteSetzen.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\ahmed\\OneDrive\\Desktop\\322\\GUIDemo\\Plans\\WerteSetzen.xaml.cs",
+              "RelativeDocumentMoniker": "Plans\\WerteSetzen.xaml.cs",
+              "ToolTip": "C:\\Users\\ahmed\\OneDrive\\Desktop\\322\\GUIDemo\\Plans\\WerteSetzen.xaml.cs",
+              "RelativeToolTip": "Plans\\WerteSetzen.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-09T09:43:18.588Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "GridDemo.xaml",
+              "DocumentMoniker": "C:\\Users\\ahmed\\OneDrive\\Desktop\\322\\GUIDemo\\Overview\\GridDemo.xaml",
+              "RelativeDocumentMoniker": "Overview\\GridDemo.xaml",
+              "ToolTip": "C:\\Users\\ahmed\\OneDrive\\Desktop\\322\\GUIDemo\\Overview\\GridDemo.xaml",
+              "RelativeToolTip": "Overview\\GridDemo.xaml",
+              "ViewState": "AgIAAKQAAAAAAAAAAAAuwNEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-01-09T09:43:23.757Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "GridDemo.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\ahmed\\OneDrive\\Desktop\\322\\GUIDemo\\Overview\\GridDemo.xaml.cs",
+              "RelativeDocumentMoniker": "Overview\\GridDemo.xaml.cs",
+              "ToolTip": "C:\\Users\\ahmed\\OneDrive\\Desktop\\322\\GUIDemo\\Overview\\GridDemo.xaml.cs",
+              "RelativeToolTip": "Overview\\GridDemo.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-09T09:43:27.434Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "TexteBearbeiten.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\ahmed\\OneDrive\\Desktop\\322\\GUIDemo\\Views\\TexteBearbeiten.xaml.cs",
+              "RelativeDocumentMoniker": "Views\\TexteBearbeiten.xaml.cs",
+              "ToolTip": "C:\\Users\\ahmed\\OneDrive\\Desktop\\322\\GUIDemo\\Views\\TexteBearbeiten.xaml.cs",
+              "RelativeToolTip": "Views\\TexteBearbeiten.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-09T09:43:13.884Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "TexteBearbeiten.xaml",
+              "DocumentMoniker": "C:\\Users\\ahmed\\OneDrive\\Desktop\\322\\GUIDemo\\Views\\TexteBearbeiten.xaml",
+              "RelativeDocumentMoniker": "Views\\TexteBearbeiten.xaml",
+              "ToolTip": "C:\\Users\\ahmed\\OneDrive\\Desktop\\322\\GUIDemo\\Views\\TexteBearbeiten.xaml",
+              "RelativeToolTip": "Views\\TexteBearbeiten.xaml",
+              "ViewState": "AgIAAA0AAAAAAAAAAADwvycAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-01-09T09:43:12.518Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "MainPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\ahmed\\OneDrive\\Desktop\\322\\GUIDemo\\MainPage.xaml.cs",
+              "RelativeDocumentMoniker": "MainPage.xaml.cs",
+              "ToolTip": "C:\\Users\\ahmed\\OneDrive\\Desktop\\322\\GUIDemo\\MainPage.xaml.cs",
+              "RelativeToolTip": "MainPage.xaml.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAYwAoAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-09T09:43:04.35Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "C:\\Users\\ahmed\\OneDrive\\Desktop\\322\\GUIDemo\\MainPage.xaml",
+              "RelativeDocumentMoniker": "MainPage.xaml",
+              "ToolTip": "C:\\Users\\ahmed\\OneDrive\\Desktop\\322\\GUIDemo\\MainPage.xaml",
+              "RelativeToolTip": "MainPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAK0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-01-09T09:43:03.073Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ListViewDemo.xaml",
+              "DocumentMoniker": "C:\\Users\\ahmed\\OneDrive\\Desktop\\322\\GUIDemo\\ProfilePage\\ListViewDemo.xaml",
+              "RelativeDocumentMoniker": "ProfilePage\\ListViewDemo.xaml",
+              "ToolTip": "C:\\Users\\ahmed\\OneDrive\\Desktop\\322\\GUIDemo\\ProfilePage\\ListViewDemo.xaml",
+              "RelativeToolTip": "ProfilePage\\ListViewDemo.xaml",
+              "ViewState": "AgIAAKMAAAAAAAAAAAAuwNAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-01-09T10:22:02.684Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ListViewDemo.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\ahmed\\OneDrive\\Desktop\\322\\GUIDemo\\ProfilePage\\ListViewDemo.xaml.cs",
+              "RelativeDocumentMoniker": "ProfilePage\\ListViewDemo.xaml.cs",
+              "ToolTip": "C:\\Users\\ahmed\\OneDrive\\Desktop\\322\\GUIDemo\\ProfilePage\\ListViewDemo.xaml.cs",
+              "RelativeToolTip": "ProfilePage\\ListViewDemo.xaml.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAqwDgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-09T10:22:06.572Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "PlanViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\ahmed\\OneDrive\\Desktop\\322\\GUIDemo\\Plans\\PlanViewModel.cs",
+              "RelativeDocumentMoniker": "Plans\\PlanViewModel.cs",
+              "ToolTip": "C:\\Users\\ahmed\\OneDrive\\Desktop\\322\\GUIDemo\\Plans\\PlanViewModel.cs",
+              "RelativeToolTip": "Plans\\PlanViewModel.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAA5wA8AAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-09T11:53:43.535Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Plan.cs",
+              "DocumentMoniker": "C:\\Users\\ahmed\\OneDrive\\Desktop\\322\\GUIDemo\\Plans\\Plan.cs",
+              "RelativeDocumentMoniker": "Plans\\Plan.cs",
+              "ToolTip": "C:\\Users\\ahmed\\OneDrive\\Desktop\\322\\GUIDemo\\Plans\\Plan.cs",
+              "RelativeToolTip": "Plans\\Plan.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBAAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-09T11:37:37.527Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Anzeigen.xaml",
+              "DocumentMoniker": "C:\\Users\\ahmed\\OneDrive\\Desktop\\322\\GUIDemo\\Settings\\Anzeigen.xaml",
+              "RelativeDocumentMoniker": "Settings\\Anzeigen.xaml",
+              "ToolTip": "C:\\Users\\ahmed\\OneDrive\\Desktop\\322\\GUIDemo\\Settings\\Anzeigen.xaml",
+              "RelativeToolTip": "Settings\\Anzeigen.xaml",
+              "ViewState": "AgIAAHEAAAAAAAAAAAAuwJ4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-01-09T14:22:45.865Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Anzeigen.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\ahmed\\OneDrive\\Desktop\\322\\GUIDemo\\Settings\\Anzeigen.xaml.cs",
+              "RelativeDocumentMoniker": "Settings\\Anzeigen.xaml.cs",
+              "ToolTip": "C:\\Users\\ahmed\\OneDrive\\Desktop\\322\\GUIDemo\\Settings\\Anzeigen.xaml.cs",
+              "RelativeToolTip": "Settings\\Anzeigen.xaml.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAUwCEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-09T14:23:29.705Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ahronbd.ttf",
+              "DocumentMoniker": "C:\\Users\\ahmed\\OneDrive\\Desktop\\322\\GUIDemo\\Resources\\Fonts\\ahronbd.ttf",
+              "RelativeDocumentMoniker": "Resources\\Fonts\\ahronbd.ttf",
+              "ToolTip": "C:\\Users\\ahmed\\OneDrive\\Desktop\\322\\GUIDemo\\Resources\\Fonts\\ahronbd.ttf",
+              "RelativeToolTip": "Resources\\Fonts\\ahronbd.ttf",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAKSSURBVDhPzZTPbxJBFMffDLCwQAUxEOkP0FJCDzUlUQ7\u002BBxy8eSYSD/43JvY/8O7Vi\u002BEPKL0QEy8NNZHUSrSAsfxmZ3/43uzOFqiJ9eZn8zKzb2a\u002B773ZmWVbW1uBYDAIjDH4F2i\u002B4zh2v993xuOx60QHe43sIVHE9d4Kis5QSLRarfeNRuNDs9k8o4FgqVQ6KJcPy/H4xgY5boksZz6f2\u002Bl0\u002Bl44HE5gxu\u002BOj4/bgXq9/nJ7eycXQ7D0awK0EyG37zXroFAIua/regrN7vV654FarfYim81uapoWlrEVjuN1bqL2m3NOWTIUzmCmDzCn71yOeOCeXhu9q8fz/YlUKgW5XI4Xi8VspVJ5xWmiZVkrYrZt37Bl//JcyhYzZVg6x7KjUnB5MombpgW/RgZMZkK\u002Buz7TD0zzCOoTJIrGSNgXVCZMG4YTEz6fT\u002BGyP/eFyFR261mSKeGVDGmRwOy6lws4\u002BTSEMxSdL0x/TM2jdjkAoVr/o6hBwzDhx4DExvCxTe3EH1PmfTGJElJweqUFxHAi4BtmF8QwMZ3Bl\u002B4MWqcjPxu/tbF11oJ4cDyfMh45p1MTej9nEEex/XwIIADQ7howGBpgWqsC60ZQw/FGSMdCWDDF/VpgyYl4AA4KEdjZjIDAjb4YGPJjUXY3ypdC1Jc94GqzRxPLnhhga7EwJO7okE7pcFiMwf5D3bmcOpZp2\u002B5qZF3Qxe1zQwg5ENehm8\u002BEvj7K66CFGMSjIXi8F4NnTxJXTwvR06gWFHLFX2Bvjo7eFnZ3DyKRiIPlkDb\u002BdZYjwwJtjGfsLp1dedYYdw8zl7dE9vFOzzudzgWrVqvPk8lkBq\u002BO5pbhlrQmKhcqpBj9wbx/Mo0JIcwrxPX8vwD8Bk7yChnmb0LrAAAAAElFTkSuQmCC",
+              "WhenOpened": "2025-01-12T13:20:35.171Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "GUIDemo.csproj.nuget.g.props",
+              "DocumentMoniker": "C:\\Users\\ahmed\\OneDrive\\Desktop\\322\\GUIDemo\\obj\\GUIDemo.csproj.nuget.g.props",
+              "RelativeDocumentMoniker": "obj\\GUIDemo.csproj.nuget.g.props",
+              "ToolTip": "C:\\Users\\ahmed\\OneDrive\\Desktop\\322\\GUIDemo\\obj\\GUIDemo.csproj.nuget.g.props",
+              "RelativeToolTip": "obj\\GUIDemo.csproj.nuget.g.props",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2025-01-12T13:19:22.921Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "CompletedToButtonTextConverter.cs",
+              "DocumentMoniker": "C:\\Users\\ahmed\\OneDrive\\Desktop\\322\\GUIDemo\\Converters\\CompletedToButtonTextConverter.cs",
+              "RelativeDocumentMoniker": "Converters\\CompletedToButtonTextConverter.cs",
+              "ToolTip": "C:\\Users\\ahmed\\OneDrive\\Desktop\\322\\GUIDemo\\Converters\\CompletedToButtonTextConverter.cs",
+              "RelativeToolTip": "Converters\\CompletedToButtonTextConverter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-10T07:47:52.361Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "App.g.i.cs",
+              "DocumentMoniker": "C:\\Users\\ahmed\\OneDrive\\Desktop\\322\\GUIDemo\\obj\\Debug\\net8.0-windows10.0.19041.0\\win10-x64\\Platforms\\Windows\\App.g.i.cs",
+              "RelativeDocumentMoniker": "obj\\Debug\\net8.0-windows10.0.19041.0\\win10-x64\\Platforms\\Windows\\App.g.i.cs",
+              "ToolTip": "C:\\Users\\ahmed\\OneDrive\\Desktop\\322\\GUIDemo\\obj\\Debug\\net8.0-windows10.0.19041.0\\win10-x64\\Platforms\\Windows\\App.g.i.cs",
+              "RelativeToolTip": "obj\\Debug\\net8.0-windows10.0.19041.0\\win10-x64\\Platforms\\Windows\\App.g.i.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAEwEoAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-09T19:39:44.173Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MauiProgram.cs",
+              "DocumentMoniker": "C:\\Users\\ahmed\\OneDrive\\Desktop\\322\\GUIDemo\\MauiProgram.cs",
+              "RelativeDocumentMoniker": "MauiProgram.cs",
+              "ToolTip": "C:\\Users\\ahmed\\OneDrive\\Desktop\\322\\GUIDemo\\MauiProgram.cs",
+              "RelativeToolTip": "MauiProgram.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAcwBwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-09T17:53:18.359Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\ahmed\\OneDrive\\Desktop\\322\\GUIDemo\\App.xaml",
+              "RelativeDocumentMoniker": "App.xaml",
+              "ToolTip": "C:\\Users\\ahmed\\OneDrive\\Desktop\\322\\GUIDemo\\App.xaml",
+              "RelativeToolTip": "App.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-01-09T17:52:40.926Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "AppShell.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\ahmed\\OneDrive\\Desktop\\322\\GUIDemo\\AppShell.xaml.cs",
+              "RelativeDocumentMoniker": "AppShell.xaml.cs",
+              "ToolTip": "C:\\Users\\ahmed\\OneDrive\\Desktop\\322\\GUIDemo\\AppShell.xaml.cs",
+              "RelativeToolTip": "AppShell.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-09T14:31:01.591Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AppShell.xaml",
+              "DocumentMoniker": "C:\\Users\\ahmed\\OneDrive\\Desktop\\322\\GUIDemo\\AppShell.xaml",
+              "RelativeDocumentMoniker": "AppShell.xaml",
+              "ToolTip": "C:\\Users\\ahmed\\OneDrive\\Desktop\\322\\GUIDemo\\AppShell.xaml",
+              "RelativeToolTip": "AppShell.xaml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABIAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-01-09T14:39:47.843Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
